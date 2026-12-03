@@ -1,0 +1,6 @@
+{
+  "name": "Al-Safar Pilgrimage — Mumbai-to-Mumbai Hajj & Umrah",
+  "description": "White-label Mumbai-to-Mumbai Hajj and Umrah tours platform featuring atmospheric scroll and click transitions, verified Makkah and Madinah hotels with Google Maps links, pilgrim price estimator, and WhatsApp quote export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
