@@ -54,12 +54,14 @@ export interface JourneyStage {
   detail: string;
 }
 
+const baseUrl = import.meta.env.BASE_URL;
+
 export const IMAGES = {
-  heroMakkah: '/src/assets/images/hero_makkah_golden_1796308679048.jpg',
-  makkahTwilight: '/src/assets/images/pkg_makkah_twilight_1796308681007.jpg',
-  madinahMorning: '/src/assets/images/pkg_madinah_morning_1796308678886.jpg',
-  hotelSuite: '/src/assets/images/hotel_haram_suite_1796308679670.jpg',
-  journeyHejaz: '/src/assets/images/journey_mumbai_hejaz_1796308680331.jpg',
+  heroMakkah: `${baseUrl}src/assets/images/hero_makkah_golden_1796308679048.jpg`,
+  makkahTwilight: `${baseUrl}src/assets/images/pkg_makkah_twilight_1796308681007.jpg`,
+  madinahMorning: `${baseUrl}src/assets/images/pkg_madinah_morning_1796308678886.jpg`,
+  hotelSuite: `${baseUrl}src/assets/images/hotel_haram_suite_1796308679670.jpg`,
+  journeyHejaz: `${baseUrl}src/assets/images/journey_mumbai_hejaz_1796308680331.jpg`,
 } as const;
 
 export const ACCENT_PRESETS = [
